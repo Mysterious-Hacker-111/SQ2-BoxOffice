@@ -14,8 +14,7 @@ the last line opens the recovered game; press `q` to quit, then the solver print
 
 ## result
 
-the solved x positions are a=36, b=38, c=41, d=42. the goal rows read `BCA` and `BGHCD`.
+the solved x positions are a=36, b=38, c=41, d=42. 
 
-**code: `BCA-BGHCD`**
 
 my first `ABC-DGHIJ` guess was wrong becuase it came from a wall-bypassed layout. this one keeps the walls and takes alot more pushes.
